@@ -1,0 +1,23 @@
+@use "../.././assets/styles/globals/variables";
+@use "../.././assets/styles/globals/mixins";
+
+.masterLayoutWrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    overflow: hidden;
+    background-color: #F2F2F2;
+
+    .contentWrapper {
+        flex: 1;
+        margin-top: 70px;
+        overflow-y: auto;
+        min-height: calc(100vh - 70px);
+    }
+
+    .contentContainer {
+        padding-top: 16px;
+        padding-bottom: 16px;
+        min-height: 100%;
+    }
+}

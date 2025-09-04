@@ -1,0 +1,10 @@
+@use '../../assets/styles/globals/variables';
+@use '../../assets/styles/globals/mixins';
+
+.authWrapper {
+    background: url(../../assets/images/bg-house.jpg);
+    min-height: 100dvh;
+    background-position: center;
+    @include mixins.flex-center;
+    padding-inline: 20px;
+}

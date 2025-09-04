@@ -1,0 +1,62 @@
+@use "../../assets/styles/globals/variables";
+@use "../../assets/styles/globals/mixins";
+
+.profileSec {
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    .titleSec {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        .edit {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 10px;
+            border: 1px solid #c6c6c6;
+            border-radius: 10px;
+        }
+    }
+
+    .avatar_name {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 40px;
+        margin-top: 0px;
+
+        .content {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+
+            img {
+                border-radius: 50%;
+                height: 120px;
+                width: 120px;
+            }
+        }
+    }
+
+    .personalInfo {
+        padding: 20px 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        .contactInfo {
+            display: flex;
+            gap: 100px;
+        }
+    }
+
+    .rentalInfo {
+        padding: 20px 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+}

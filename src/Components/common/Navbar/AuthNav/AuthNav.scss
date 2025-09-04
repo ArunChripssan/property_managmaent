@@ -1,0 +1,9 @@
+@use "../../../../assets/styles/globals/variables" as var;
+@use "../../../../assets/styles/globals/mixins";
+
+.authNav {
+    .logo {
+        display: flex;
+        align-items: center;
+    }
+}

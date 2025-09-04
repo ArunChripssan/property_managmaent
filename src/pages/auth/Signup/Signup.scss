@@ -1,0 +1,36 @@
+@use "../../../assets/styles/globals/mixins";
+@use "../../../assets/styles/globals/variables";
+
+.signupContainer {
+    margin-top: 65px;
+    max-width: 600px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding-block: 4rem;
+    padding-inline: 2rem;
+
+    .signupForm {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+
+        .inputField {
+            & .formControl {
+                border-radius: 10px;
+            }
+        }
+        .passwordField {
+            display: flex;
+            gap: 1rem;
+        }
+        .loc-contactField {
+            display: flex;
+            gap: 1rem;
+        }
+    }
+    .actionBtn {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+}

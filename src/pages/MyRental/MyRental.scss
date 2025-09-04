@@ -1,0 +1,17 @@
+@use "../../assets/styles/globals/variables" as var;
+@use "../../assets/styles/globals/mixins";
+
+.myRentalSec {
+    min-height: fit-content;
+    display: flex;
+
+    .leftSec {
+        max-width: 50%;
+        min-height: 700px;
+
+        img{
+            object-fit: cover;
+            object-position: center;
+        }
+    }
+}
