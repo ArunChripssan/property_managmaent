@@ -1,7 +1,6 @@
 import "./PropertyCard.scss";
 import React from "react";
 import type Property from "../../interface/PropertyTypes";
-import Typography from "@mui/material/Typography";
 import Divider from "@mui/material/Divider";
 import Card from "@mui/material/Card";
 

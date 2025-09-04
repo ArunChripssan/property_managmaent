@@ -1,6 +1,6 @@
 import "./ForgotPassword.scss";
 import React, { useEffect } from "react";
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { useFormik } from "formik";
 import * as Yup from "yup";
 import { useAppDispatch, useAppSelector } from "../../../state/store/hook";
@@ -17,7 +17,6 @@ import { clearError } from "../../../features/auth/slice";
 const ForgotPassword: React.FC = () => {
     const dispatch = useAppDispatch();
     const location = useLocation();
-    const navigate = useNavigate();
     const { loading, isResetMailSent, error } = useAppSelector(
         (state) => state.auth
     );
